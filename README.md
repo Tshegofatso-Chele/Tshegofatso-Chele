@@ -22,7 +22,7 @@ I enjoy turning ideas into practical solutions, exploring different technologies
 - Continuously developing my programming and technical skills.
 - Looking forward to contributing to meaningful software projects.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Programming Languages**
 
