@@ -10,17 +10,17 @@
 
 ---
 
-## 👩🏽‍💻 About Me
+## About Me
 
 I'm a Bachelor of Science in Computer Science student with a strong interest in software engineering and application development.
 
 I enjoy turning ideas into practical solutions, exploring different technologies and strengthening my technical skills through hands-on projects.
 
-- 🎓 Pursuing a BSc in Computer Science.
-- 💻 Interested in software engineering and full-stack development.
-- 🧩 Enjoy problem-solving and learning new technologies.
-- 🌱 Continuously developing my programming and technical skills.
-- 🚀 Looking forward to contributing to meaningful software projects.
+- Pursuing a BSc in Computer Science.
+- Interested in software engineering and full-stack development.
+- Enjoy problem-solving and learning new technologies.
+- Continuously developing my programming and technical skills.
+- Looking forward to contributing to meaningful software projects.
 
 ## 🛠️ Technical Skills
 
@@ -40,7 +40,7 @@ I enjoy turning ideas into practical solutions, exploring different technologies
 
 `Git` `GitHub` `Visual Studio Code` `IntelliJ IDEA` `Linux`
 
-## 🚀 Projects
+## Projects
 
 Here are some of the projects I've worked on:
 
@@ -50,14 +50,14 @@ Here are some of the projects I've worked on:
 | Food By K | Food ordering and e-commerce website | PHP, JavaScript, HTML, CSS |
 | Smart Warehouse | RFID-based warehouse dispatch and verification system | C++, Arduino |
 
-## 📚 Currently Focused On
+## Currently Focused On
 
 - Improving software development practices.
 - Strengthening object-oriented programming skills.
 - Building practical applications.
 - Learning more about software architecture and databases.
 
-## 🤝 Let's Connect
+## Let's Connect 🤝
 
 <p>
   <a href="https://github.com/Tshegofatso-Chele">
